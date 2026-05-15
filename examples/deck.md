@@ -152,6 +152,30 @@ sequenceDiagram
 
 ---
 
+## Three readers
+
+![w:220](adam.png) ![w:220](antony.png) ![w:220](clista.png)
+
+*Adam, Antony, and Clista.* Three readers we design for. Inline images sized via Marp's `![w:220]` directive.
+
+---
+
+![bg left:40%](clista.png)
+
+## Clista
+
+Senior researcher with a low tolerance for friction. The marginalia matter as much as the body text.
+
+---
+
+![bg right:45%](adam.png)
+
+## Adam
+
+Director of engineering. Reads source before documentation. Wants tools that get out of the way.
+
+---
+
 <!-- _class: lead -->
 <!-- _paginate: false -->
 

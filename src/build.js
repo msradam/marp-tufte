@@ -194,6 +194,26 @@ td {
   border-bottom: 1px solid;
 }
 
+/* Images — Marp canonical embedding (inline, ![bg], ![bg left/right]) */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+p > img { display: inline-block; }
+p img + img { margin-left: 0.6em; }
+figure { margin: 1em 0; }
+figure img { display: block; }
+figcaption {
+  font-family: var(--tufte-font);
+  font-style: italic;
+  font-size: 0.78em;
+  color: var(--tufte-secondary);
+  margin-top: 0.5em;
+  line-height: 1.4;
+  max-width: 36em;
+}
+
 mark {
   padding: 0 0.15em;
   border-radius: 1px;
