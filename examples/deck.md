@@ -21,7 +21,7 @@ footer: 'Tufte for Marp'
 # What's in the box
 
 - ET Book, the typeface of Tufte's books
-- Near-white (#fffff8) and near-black (#111) — ink on paper
+- Near-white (#fffff8) and near-black (#111), ink on paper
 - Light and dark variants
 - No decoration: no colored bars, no heavy borders
 - The same restraint Tufte applies to charts
@@ -30,7 +30,7 @@ footer: 'Tufte for Marp'
 
 ## Typography
 
-The body uses ET Book roman. *Headings are set in italic* at decreasing weights. Inline `code` falls back to Lucida Console and Courier — intentionally unsexy, in the terminal tradition.
+The body uses ET Book roman. *Headings are set in italic* at decreasing weights. Inline `code` falls back to Lucida Console and Courier, intentionally unsexy, in the terminal tradition.
 
 > Clutter and confusion are failures of design, not attributes of information.
 >
@@ -154,9 +154,9 @@ sequenceDiagram
 
 ## Three readers
 
-![w:220](adam.png) ![w:220](antony.png) ![w:220](clista.png)
+![w:220](img/aadam.png) ![w:220](img/antony.png) ![w:220](img/clista.png)
 
-*Adam, Antony, and Clista.* Three readers we design for. Inline images sized via Marp's `![w:220]` directive — `![w:220](file.png)`. Wrap in `<figure>` to add an italic caption underneath, in the Tufte tradition.
+*Adam, Antony, and Clista.* Three readers we design for. Inline images sized via Marp's `![w:220]` directive, `![w:220](file.png)`. Wrap in `<figure>` to add an italic caption underneath, in the Tufte tradition.
 
 ---
 

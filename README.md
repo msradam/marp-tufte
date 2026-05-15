@@ -63,7 +63,7 @@ Add to `.vscode/settings.json`:
 
 | Class            | Effect                                           |
 | ---------------- | ------------------------------------------------ |
-| `lead`           | Title slide — large roman h1 with hairline rule, italic subtitle |
+| `lead`           | Title slide, large roman h1 with hairline rule, italic subtitle |
 | `split`          | Two-column grid                                  |
 | `dark` / `invert`| Tufte's own dark palette (#151515 / #ddd)        |
 | `light`          | Force light tokens inside a `tufte-dark` deck    |
@@ -133,6 +133,10 @@ examples/
 This is a personal project based on [tufte-css](https://github.com/edwardtufte/tufte-css) by Dave Liepmann, which is itself inspired by Edward Tufte's book designs. Not affiliated with Edward Tufte or his publisher. ET Book was created by Dmitry Krasny, Bonnie Scranton, and Edward Tufte and is licensed under the MIT License.
 
 Run `npm run build` after upgrading `tufte-css` to regenerate themes and refresh font files.
+
+## Credits
+
+Persona illustrations in `examples/img/` by [Victoruler](https://www.flaticon.com/authors/victoruler) on [Flaticon](https://www.flaticon.com/).
 
 ## License
 
