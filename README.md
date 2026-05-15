@@ -8,10 +8,48 @@ ET Book font. Near-white (#fffff8) background. Near-black (#111) text. No decora
 
 Run `npm run example` to generate `examples/deck.html`, `examples/deck.pdf`, and `examples/deck.pptx` from the included demo deck.
 
-## Quick start
+## Install
 
-1. Clone or download the repo.
-2. Create a markdown file:
+Save the theme files anywhere on your system. A common spot is `~/.marp/themes/`:
+
+```bash
+mkdir -p ~/.marp/themes
+curl -sL https://raw.githubusercontent.com/msradam/marp-tufte/main/themes/tufte.css      -o ~/.marp/themes/tufte.css
+curl -sL https://raw.githubusercontent.com/msradam/marp-tufte/main/themes/tufte-dark.css -o ~/.marp/themes/tufte-dark.css
+```
+
+### VS Code
+
+Install the [Marp for VS Code](https://marketplace.visualstudio.com/items?itemName=marp-team.marp-vscode) extension. Open your user settings JSON (`Cmd/Ctrl+Shift+P`, then `Preferences: Open User Settings (JSON)`) and add:
+
+```json
+{
+  "markdown.marp.themes": [
+    "/Users/YOU/.marp/themes/tufte.css",
+    "/Users/YOU/.marp/themes/tufte-dark.css"
+  ]
+}
+```
+
+Replace `/Users/YOU` with the output of `echo "$HOME"` (or `%USERPROFILE%` on Windows). Once saved, any `.md` file with `marp: true` and `theme: tufte` in the front matter previews with this theme. No per-folder install, no clone.
+
+### CLI
+
+```bash
+marp --theme ~/.marp/themes/tufte.css deck.md -o deck.html
+```
+
+For a project-wide config, drop a `.marprc.js` next to the deck:
+
+```js
+const path = require('path');
+const os = require('os');
+module.exports = {
+  themeSet: [path.join(os.homedir(), '.marp', 'themes')],
+};
+```
+
+### Minimal deck
 
 ```markdown
 ---
@@ -30,33 +68,6 @@ paginate: true
 
 - Point one
 - Point two
-```
-
-3. Run Marp pointing at the theme:
-
-```bash
-marp --theme themes/tufte.css deck.md -o deck.html
-```
-
-For the dark variant:
-
-```bash
-marp --theme themes/tufte-dark.css deck.md -o deck.html
-```
-
-The ET Book font files are in `fonts/` and are referenced by relative path from the CSS. No network request needed.
-
-## VS Code
-
-Add to `.vscode/settings.json`:
-
-```json
-{
-  "markdown.marp.themes": [
-    "./themes/tufte.css",
-    "./themes/tufte-dark.css"
-  ]
-}
 ```
 
 ## Per-slide variants
