@@ -69,7 +69,7 @@ pre {
   background: var(--tufte-code-bg);
 }
 
-/* Syntax — muted, ink-like */
+/* Syntax, muted, ink-like */
 .hljs-keyword,
 .hljs-selector-tag { color: #111; font-weight: bold; }
 .hljs-string,
@@ -221,7 +221,7 @@ td {
   border-bottom: 1px solid;
 }
 
-/* Images — Marp canonical embedding (inline, ![bg], ![bg left/right]) */
+/* Images, Marp canonical embedding (inline, ![bg], ![bg left/right]) */
 img {
   max-width: 100%;
   height: auto;

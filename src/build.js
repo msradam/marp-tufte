@@ -194,7 +194,7 @@ td {
   border-bottom: 1px solid;
 }
 
-/* Images — Marp canonical embedding (inline, ![bg], ![bg left/right]) */
+/* Images, Marp canonical embedding (inline, ![bg], ![bg left/right]) */
 img {
   max-width: 100%;
   height: auto;
@@ -331,7 +331,7 @@ pre {
   background: var(--tufte-code-bg);
 }
 
-/* Syntax — muted, ink-like */
+/* Syntax, muted, ink-like */
 .hljs-keyword,
 .hljs-selector-tag { color: #111; font-weight: bold; }
 .hljs-string,
@@ -382,7 +382,7 @@ function buildDark() {
  * @size 4:3 960px 720px
  *
  * Marp theme based on tufte-css and Edward Tufte's typographic principles.
- * Dark variant — Tufte's own dark-mode palette.
+ * Dark variant, Tufte's own dark-mode palette.
  * ET Book font by Dmitry Krasny, Bonnie Scranton, and Edward Tufte.
  * Not affiliated with Edward Tufte.
  *
