@@ -198,9 +198,8 @@ td {
 img {
   max-width: 100%;
   height: auto;
-  display: block;
 }
-p > img { display: inline-block; }
+p img { display: inline-block; vertical-align: middle; }
 p img + img { margin-left: 0.6em; }
 figure { margin: 1em 0; }
 figure img { display: block; }
