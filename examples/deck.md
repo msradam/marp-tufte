@@ -156,7 +156,7 @@ sequenceDiagram
 
 ![w:220](img/aadam.png) ![w:220](img/antony.png) ![w:220](img/clista.png)
 
-*Adam, Antony, and Clista.* Three readers we design for. Inline images sized via Marp's `![w:220]` directive, `![w:220](file.png)`. Wrap in `<figure>` to add an italic caption underneath, in the Tufte tradition.
+*Aadam, Antony, and Clista.* Three readers we design for. Inline images sized via Marp's `![w:220]` directive, `![w:220](file.png)`. Wrap in `<figure>` to add an italic caption underneath, in the Tufte tradition.
 
 ---
 
